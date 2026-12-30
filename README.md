@@ -1,26 +1,20 @@
-<p align="center" width="30%">
-    <img src="./src/assets/graphics/landing-shoe.svg" alt="Nike logo"/>
-</p>
+# Up There
 
-# Nike website concept
+a shoe shop with a scroll story about shoes on a wire It works on phones and computers.
 
-Nike website concept developed for school project. <br>
-This project was prototyped with [Adobe XD](https://www.adobe.com/si/products/xd.html) and build with [React.js](https://reactjs.org/).<br>
-You can find UI design prototype file at: `src/assets/Landing.svg`.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Available Scripts
+## Run it
 
-In the project directory, you can run:
+Open `index.html` in a browser. There is nothing to install.
 
-#### `npm start`
+## Change it
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-#### `npm test`
+This is a demo. Orders are not sent anywhere.
 
-Launches the test runner in the interactive watch mode.<br />
+## Source
 
-#### `npm run build`
-
-Builds the app for production to the `build` folder.<br />
+Based on a Nike website concept made with React. The page, styles and scripts were rewritten; the pictures were drawn for this version.
